@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 dynamic = ["version"]
 dependencies = [
     "ayla-iot-unofficial==1.5.2",
-    "mcp==2.3.0",
+    "mcp==2.4.1",
     "pydantic>=2",  # for the tools' input descriptions; mcp pins the version
 ]
 
